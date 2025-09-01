@@ -34,6 +34,18 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Data
 
         public SqlCommand CreateCommand(SqlConnection StringConn, string sql)
         {
+            try
+                {
+                if (_connection.State == ConnectionState.Open)
+                {
+                    _connection.Close();
+                }
+            }
+            catch (Exception)
+            {
+                throw;
+            }
+            _connection.Open();
             var cmd = new SqlCommand(sql, StringConn);
             cmd.CommandType = CommandType.Text;
             return cmd;

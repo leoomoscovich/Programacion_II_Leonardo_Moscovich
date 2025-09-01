@@ -44,13 +44,8 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Data\DataHelper.cs" />
+    <Compile Include="Data\iPersonaRepository.cs" />
     <Compile Include="Data\PersonaRepository.cs" />
-    <Compile Include="Data\IPersonaRepository.cs">
-      <SubType>Component</SubType>
-    </Compile>
-    <Compile Include="Data\IPersonaRepository.Designer.cs">
-      <DependentUpon>IPersonaRepository.cs</DependentUpon>
-    </Compile>
     <Compile Include="Domain\Clientes.cs" />
     <Compile Include="Domain\Persona.cs" />
     <Compile Include="Program.cs" />
