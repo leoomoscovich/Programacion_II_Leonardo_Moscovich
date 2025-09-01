@@ -1,6 +1,6 @@
 ﻿namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Data
 {
-    partial class IPersonaRepositoryy
+    partial class IPersonaRepository
     {
         /// <summary>
         /// Variable del diseñador necesaria.

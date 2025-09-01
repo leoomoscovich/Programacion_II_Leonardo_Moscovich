@@ -8,14 +8,14 @@ using System.Threading.Tasks;
 
 namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Data
 {
-    public partial class IPersonaRepositoryy : Component
+    public partial class IPersonaRepository : Component
     {
-        public IPersonaRepositoryy()
+        public IPersonaRepository()
         {
             InitializeComponent();
         }
 
-        public IPersonaRepositoryy(IContainer container)
+        public IPersonaRepository(IContainer container)
         {
             container.Add(this);
 

@@ -4,6 +4,7 @@ using System.Linq;
 using System.Security.Policy;
 using System.Text;
 using System.Threading.Tasks;
+using Tarea_Programacion_II_Leonardo_Moscovich_421457.Domain;
 
 namespace Tarea_Programacion_II_Leonardo_Moscovich_421457
 {
@@ -17,6 +18,11 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457
                 new Clientes("Leonardo Moscovich", "Calle Falsa 123", "123456789", "leoomoscovich@gmail.com"),
                 new Clientes("Juan Perez", "Avenida Siempre Viva 456", "987654321", "juancito123@gmail.com")
             };
+
+            foreach (var persona in personas)
+            {
+                persona.MostrarInformacion();
+            }
         }
     }
 
@@ -69,46 +75,11 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457
             return articulo.pPrecioUnitario * cantidad;
         }
     }
-    // Cambia la clase Persona de internal a public para que coincida la accesibilidad con Clientes
-    public abstract class Persona
-    {
-        
-        public string NombreCompleto
-        { get; set; }
-        public string Direccion
-        { get; set; }
-        public string Telefono
-        { get; set; }
-        public string Email
-        { get; set; }
-        public Persona(string nombreCompleto, string direccion, string telefono, string email)
-        {
-            if (string.IsNullOrEmpty(NombreCompleto))
-                throw new ArgumentException("El nombre no puede estar vacío.");
-            nombreCompleto = NombreCompleto;
-            direccion = Direccion;
-            telefono = Telefono;
-            email = Email;
-        }
 
-        public abstract void MostrarInformacion();
-    }
+ 
 
-    public class Clientes:Persona
-    {
-        public Clientes(string nombreCompleto, string direccion, string telefono, string email)
-            : base(nombreCompleto, direccion, telefono, email)
-        { 
 
-        }
 
-        public override void MostrarInformacion()
-        {
-            Console.WriteLine($"Nombre: {NombreCompleto}, Dirección: {Direccion}, Teléfono: {Telefono}, Email: {Email}");
-        }
-
-       
-    }
 
 
 

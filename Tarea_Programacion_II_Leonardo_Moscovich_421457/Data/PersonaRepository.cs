@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Data
 {
-    internal class IPersonaRepository
+    internal class PersonaRepository
     {
     }
 }
