@@ -14,12 +14,35 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Data
         {
 
             var list = new List<Persona>();
+            //Crear la conexion
             var cn = new SqlConnection(Properties.Resources.CadenaConexion);
+            //Crear el comando
             var cmd = new SqlCommand(@"
-                select id, nombre, apellido, email, telefono, estado_civil
+                select id_Cliente, nombre, apellido, email, telefono, estado_civil
                 from cliente ", cn);
-            var datahelper = DataHelper.Instance.CreateCommand(cn, cmd );
 
+            //Abrir conexion
+            cn.Open();
 
+            //Ejecutar el comando y mapear filas 
+
+            using (var dr = cmd.ExecuteReader())
+            {
+                while (dr.Read())
+                {
+                    var cliente = new Clientes(
+                        Convert.ToInt32(dr["id_Cliente"]),
+                        dr["nombre"].ToString(),
+                        dr["apellido"].ToString(),
+                        dr["email"].ToString(),
+                        dr["telefono"].ToString(),
+                        dr["estado_civil"].ToString()
+                        );
+                    
+                    list.Add(cliente);
+                }
+            }
+            return list;
         }
+    }
 }

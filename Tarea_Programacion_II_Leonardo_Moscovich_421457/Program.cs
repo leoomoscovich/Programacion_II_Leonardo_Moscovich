@@ -15,8 +15,7 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457
 
             List<Persona> personas = new List<Persona>
             {
-                new Clientes("Leonardo Moscovich", "Calle Falsa 123", "123456789", "leoomoscovich@gmail.com"),
-                new Clientes("Juan Perez", "Avenida Siempre Viva 456", "987654321", "juancito123@gmail.com")
+                
             };
 
             foreach (var persona in personas)

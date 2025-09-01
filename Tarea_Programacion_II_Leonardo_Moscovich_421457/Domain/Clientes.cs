@@ -8,15 +8,15 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Domain
 {
     public class Clientes : Persona
     {
-        public Clientes(string nombreCompleto, string direccion, string telefono, string email)
-            : base(nombreCompleto, direccion, telefono, email)
+        public Clientes(int id,string nombre, string apellido, string telefono, string email, string estado_civil)
+            : base(id,nombre, apellido,  telefono, email,estado_civil)
         {
 
         }
 
         public override void MostrarInformacion()
         {
-            Console.WriteLine($"Nombre: {NombreCompleto}, Dirección: {Direccion}, Teléfono: {Telefono}, Email: {Email}");
+            Console.WriteLine($"Nombre: {Nombre} {Apellido}, Teléfono: {Telefono}, Email: {Email}, Estado Civil {Estado_Civil}");
         }
 
 
