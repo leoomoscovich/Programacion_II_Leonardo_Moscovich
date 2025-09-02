@@ -6,7 +6,12 @@ using System.Threading.Tasks;
 
 namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Domain
 {
-    internal class Factura
+    public class Factura
     {
+        public int NroFactura { get; set; }          
+        public DateTime Fecha { get; set; } = DateTime.Now;
+        public int IdCliente { get; set; }         
+        public int IdFormaPago { get; set; }      
+        public List<DetalleFactura> Detalles { get; } = new List<DetalleFactura>();
     }
 }

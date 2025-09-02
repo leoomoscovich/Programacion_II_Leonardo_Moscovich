@@ -46,7 +46,11 @@
     <Compile Include="Data\DataHelper.cs" />
     <Compile Include="Data\iPersonaRepository.cs" />
     <Compile Include="Data\PersonaRepository.cs" />
+    <Compile Include="Domain\Articulo.cs" />
     <Compile Include="Domain\Clientes.cs" />
+    <Compile Include="Domain\DetalleFactura.cs" />
+    <Compile Include="Domain\Factura.cs" />
+    <Compile Include="Domain\FormaPago.cs" />
     <Compile Include="Domain\Persona.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />

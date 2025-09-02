@@ -7,7 +7,7 @@ using Tarea_Programacion_II_Leonardo_Moscovich_421457.Domain;
 
 namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Data
 {
-    public class iPersonaRepository
+    public interface iPersonaRepository
     {
         List<Persona> GetAll();
         Persona GetById(int id);
