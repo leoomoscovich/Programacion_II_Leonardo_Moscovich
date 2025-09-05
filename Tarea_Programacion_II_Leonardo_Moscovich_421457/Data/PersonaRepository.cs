@@ -39,9 +39,9 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Data
 
             var list = new List<Persona>();
             //Crear la conexion
-            var cn = new SqlConnection(Properties.Resources.CadenaConexion);
+             var cn = new SqlConnection(Properties.Resources.CadenaConexion);
             //Crear el comando
-            var cmd = new SqlCommand(@"
+             var cmd = new SqlCommand(@"
                 select id_Cliente, nombre, apellido, email, telefono, estado_civil
                 from cliente ", cn);
 

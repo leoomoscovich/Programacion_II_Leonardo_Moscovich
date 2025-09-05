@@ -45,6 +45,13 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457
 
     public class FormaPago
     {
+        private int id_forma;
+
+        public int pId_forma
+        {
+            get { return id_forma; }
+            set { id_forma = value; }
+        }
         private string nombre;
         public string pNombre
         {

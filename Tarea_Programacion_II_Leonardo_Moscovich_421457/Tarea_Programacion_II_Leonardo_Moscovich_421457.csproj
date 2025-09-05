@@ -43,7 +43,11 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Data\ArticuloRepository.cs" />
     <Compile Include="Data\DataHelper.cs" />
+    <Compile Include="Data\FormaPagoRepository.cs" />
+    <Compile Include="Data\iArticuloRepository.cs" />
+    <Compile Include="Data\iFormaPagoRepository.cs" />
     <Compile Include="Data\iPersonaRepository.cs" />
     <Compile Include="Data\PersonaRepository.cs" />
     <Compile Include="Domain\Articulo.cs" />
@@ -69,6 +73,9 @@
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
     </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Models\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
