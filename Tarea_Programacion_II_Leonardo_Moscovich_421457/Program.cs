@@ -13,80 +13,12 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457
         static void Main(string[] args)
         {
 
-            List<Persona> personas = new List<Persona>
-            {
-                
-            };
-
-            foreach (var persona in personas)
-            {
-                persona.MostrarInformacion();
-            }
-        }
-    }
-
-    public class Articulos
-    {
-        private string nombre;
-        private double precioUnitario;
-        public string pNombre
-        {
-            get { return nombre; }
-            set { nombre = value; }
-        }
-        public double pPrecioUnitario
-        {
-            get { return precioUnitario; }
-            set { precioUnitario = value; }
+            
         }
 
+  
 
     }
-
-    public class FormaPago
-    {
-        private int id_forma;
-
-        public int pId_forma
-        {
-            get { return id_forma; }
-            set { id_forma = value; }
-        }
-        private string nombre;
-        public string pNombre
-        {
-            get { return nombre; }
-            set { nombre = value; }
-        }
-
-    }
-
-    public class  DetalleFactura
-    {
-        private Articulos articulo;
-        private int cantidad;
-        public Articulos pArticulo
-        {
-            get { return articulo; }
-            set { articulo = value; }
-        }
-        public int pCantidad
-        {
-            get { return cantidad; }
-            set { cantidad = value; }
-        }
-
-        public double CalcularTotal()
-        { 
-            return articulo.pPrecioUnitario * cantidad;
-        }
-    }
-
- 
-
-
-
-
 
 
 }

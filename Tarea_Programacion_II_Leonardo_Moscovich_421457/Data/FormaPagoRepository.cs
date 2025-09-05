@@ -25,8 +25,8 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Data
                     {
                         var forma = new FormaPago
                         {
-                            pId_forma = Convert.ToInt32(dr["Id_FormaPago"]),
-                            pNombre = dr["nombre"].ToString()
+                            Id_Forma = Convert.ToInt32(dr["Id_FormaPago"]),
+                            Nombre = dr["nombre"].ToString()
                         };
 
                         formasPago.Add(forma);
@@ -35,5 +35,39 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Data
                 return formasPago;
             }
         }
+
+
+        //Metodo GetById hecho con un constructor SIN parametros
+        public FormaPago GetById(int id)
+        {
+            SqlConnection conn = new SqlConnection(Properties.Resources.CadenaConexion);
+            SqlCommand cmd = new SqlCommand("SELECT Id_FormaPago, nombre FROM FormaPago WHERE Id_FormaPago = @id", conn);
+            cmd.Parameters.AddWithValue("@id", id);
+            try
+            {
+                conn.Open();
+                SqlDataReader dr = cmd.ExecuteReader();
+                if (dr.Read())
+                {
+                    FormaPago forma = new FormaPago
+                    {
+                        Id_Forma = Convert.ToInt32(dr["Id_FormaPago"]),
+                        Nombre = dr["nombre"].ToString()
+                    };
+                    return forma;
+                }
+                else
+                {
+                    return null;
+                }
+            }
+            finally
+            {
+                if (conn.State != System.Data.ConnectionState.Closed) conn.Close();
+                
+            }
+            
+        }
+
     }
 }
