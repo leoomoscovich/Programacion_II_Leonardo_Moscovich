@@ -61,7 +61,7 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Properties {
         }
         
         /// <summary>
-        ///   Busca una cadena traducida similar a Data Source=DESKTOP-CFTFTLN;Initial Catalog=PrimeraTarea;User ID=sa.
+        ///   Busca una cadena traducida similar a Data Source=DESKTOP-CFTFTLN;Initial Catalog=PrimeraTarea;Integrated Security=True;.
         /// </summary>
         internal static string CadenaConexion {
             get {

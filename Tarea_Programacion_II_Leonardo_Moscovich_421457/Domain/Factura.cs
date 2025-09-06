@@ -21,6 +21,20 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Domain
             IdCliente = idCliente;
             IdFormaPago = idFormaPago;
         }
+
+        public Factura(DateTime fecha, int idCliente, int idFormaPago)
+        {
+            
+            Fecha = fecha;
+            IdCliente = idCliente;
+            IdFormaPago = idFormaPago;
+        }
+
+        public Factura()
+        {
+        }
+
+
     }
 
 

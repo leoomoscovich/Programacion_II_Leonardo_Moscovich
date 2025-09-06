@@ -9,7 +9,7 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Data
 {
     public interface iArticuloRepository 
     {
-        List<Articulo> GetAll();
-        Articulo GetById(int id);
+         List<Articulo> GetAll();
+         Articulo GetById(int id);
     }
 }

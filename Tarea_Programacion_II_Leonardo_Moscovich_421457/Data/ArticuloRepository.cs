@@ -8,9 +8,9 @@ using Tarea_Programacion_II_Leonardo_Moscovich_421457.Domain;
 
 namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Data
 {
-    public class ArticuloRepository
+    public class ArticuloRepository : iArticuloRepository        
     {
-        List <Articulo> GetAll()
+        public List <Articulo> GetAll()
         {
             List<Articulo> articulos = new List<Articulo>();
             SqlConnection con = new SqlConnection(Properties.Resources.CadenaConexion);

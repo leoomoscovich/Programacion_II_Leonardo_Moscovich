@@ -8,13 +8,13 @@ using Tarea_Programacion_II_Leonardo_Moscovich_421457.Domain;
 
 namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Data
 {
-    public class FormaPagoRepository
+    public class FormaPagoRepository : iFormaPagoRepository
     {
-        List<FormaPago> GetAll()
+        public List<FormaPago> GetAll()
         {
             { 
                 SqlConnection con = new SqlConnection(Properties.Resources.CadenaConexion);
-                SqlCommand cmd = new SqlCommand("SELECT Id_FormaPago, nombre FROM FormaPago", con);
+                SqlCommand cmd = new SqlCommand("SELECT Id_Forma, nombre FROM FormaPago", con);
                 var formasPago = new List<FormaPago>();
 
                 con.Open();
