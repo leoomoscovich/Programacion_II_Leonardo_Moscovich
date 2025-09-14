@@ -87,16 +87,44 @@ namespace WebApiTarea1.Controllers
                 }
                 else
                 {
-                    return StatusCode(500, "Error al guardar el producto");
+                    return StatusCode(500, "Error al guardar la persona");
                 }
 
             }
 
             catch
             {
-                return StatusCode(500, "Error INTERNO alprocesar la solicitud");
+                return StatusCode(500, "Error INTERNO al procesar la solicitud");
             }
 
+        }
+
+        [HttpPut("{id}")]
+
+        public IActionResult Put(int id, [FromBody] Persona oPersona)
+        {
+            try
+            {
+                if (oPersona == null)
+                {
+                    return BadRequest("Datos de persona invalidos");
+                }
+                oPersona.Id = id;
+                bool result = _servicio.Update(oPersona);
+                if (result)
+                {
+                    return Ok("Guardado con exito");
+                }
+                else
+                {
+                    return StatusCode(500, "Error al guardar la persona");
+                }
+            }
+
+            catch (Exception ex) 
+            {
+                return StatusCode(500, "Error INTERNO al procesar la solicitud");
+            }
         }
     }
 }
