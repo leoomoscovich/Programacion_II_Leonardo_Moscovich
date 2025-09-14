@@ -11,7 +11,7 @@ namespace Negocio.Core.services
     {
         IEnumerable<Persona> GetAll();
         Persona GetById(int id);
-        bool Update(int id, Persona persona);
+        bool Update(Persona persona);
         bool Delete(int id);
     }
 

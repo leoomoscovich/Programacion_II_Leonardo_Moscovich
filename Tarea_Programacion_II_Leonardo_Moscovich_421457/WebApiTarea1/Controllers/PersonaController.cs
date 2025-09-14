@@ -70,9 +70,9 @@ namespace WebApiTarea1.Controllers
             }
         }
 
-        [HttpPost("{id}")]
+        [HttpPost]
 
-        public IActionResult Post(Persona oPersona, int id)
+        public IActionResult Post([FromBody] Persona oPersona)
         {
             try
             {
@@ -80,8 +80,7 @@ namespace WebApiTarea1.Controllers
                 {
                     return BadRequest("Datos de persona invalidos");
                 }
-
-                bool result = _servicio.Update(id, oPersona);
+                bool result = _servicio.Update(oPersona);
                 if (result)
                 {
                     return Ok("Guardado con exito");

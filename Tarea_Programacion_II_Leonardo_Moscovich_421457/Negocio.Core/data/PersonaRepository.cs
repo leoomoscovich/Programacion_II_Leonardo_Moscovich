@@ -2,10 +2,6 @@
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using Microsoft.Azure.Amqp.Framing;
 using Tarea_Programacion_II_Leonardo_Moscovich_421457.Domain;
 
 namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Data

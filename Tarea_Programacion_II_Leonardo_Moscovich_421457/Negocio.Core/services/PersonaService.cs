@@ -30,9 +30,9 @@ namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Services
             return _repo.GetById(id);
         }
 
-        public bool Update(int id, Persona persona)
+        public bool Update( Persona persona)
         {
-            persona.Id = id;
+            
             return _repo.Save(persona);
         }
 
