@@ -1,9 +1,13 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36414.22 d17.14
+VisualStudioVersion = 17.14.36414.22
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Tarea_Programacion_II_Leonardo_Moscovich_421457", "Tarea_Programacion_II_Leonardo_Moscovich_421457\Tarea_Programacion_II_Leonardo_Moscovich_421457.csproj", "{786BA7DE-860E-4D13-BB09-C7816C93E3E3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebApiTarea1", "Tarea_Programacion_II_Leonardo_Moscovich_421457\WebApiTarea1\WebApiTarea1.csproj", "{3A7BCC1E-C4D2-E973-E378-B26998D319E5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Negocio.Core", "Tarea_Programacion_II_Leonardo_Moscovich_421457\Negocio.Core\Negocio.Core.csproj", "{C5E64671-1BFF-439B-A2D6-7EB4034F67A1}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -15,6 +19,14 @@ Global
 		{786BA7DE-860E-4D13-BB09-C7816C93E3E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{786BA7DE-860E-4D13-BB09-C7816C93E3E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{786BA7DE-860E-4D13-BB09-C7816C93E3E3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A7BCC1E-C4D2-E973-E378-B26998D319E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A7BCC1E-C4D2-E973-E378-B26998D319E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A7BCC1E-C4D2-E973-E378-B26998D319E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A7BCC1E-C4D2-E973-E378-B26998D319E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5E64671-1BFF-439B-A2D6-7EB4034F67A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5E64671-1BFF-439B-A2D6-7EB4034F67A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5E64671-1BFF-439B-A2D6-7EB4034F67A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5E64671-1BFF-439B-A2D6-7EB4034F67A1}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

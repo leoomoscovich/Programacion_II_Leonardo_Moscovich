@@ -22,24 +22,54 @@ namespace WebApiTarea1.Controllers
 
             catch (Exception ex) 
             {
-                return StatusCode(500, "No se ha podido obtener a la persona");
+                return StatusCode(500, "No se ha podido obtener a las personas");
             }
 
             
         }
 
-        [HttpGet]
-        public IActionResult GetById()
+        [HttpGet("{id}")]
+        public IActionResult GetById(int id)
         {
             try
             {
+                var persona = _servicio.GetById(id);
+                if (persona == null)
+                    {
+                    return NotFound($"No se ha encontrado a la persona con ID: {id}");
 
+                }
+                return Ok(persona);
             }
             catch (Exception ex) 
             {
-
+                return StatusCode(500, "No se ha podido obtener a la persona");
             }
         }
 
+        [HttpDelete("{id}")]
+
+        public IActionResult Delete(int id)
+        {
+            try
+            {
+                var persona = _servicio.Delete(id);
+                if (persona == null)
+                {
+                    return NotFound($"No se ha encontrado a la persona que se quiere eliminar");
+
+                }
+                return Ok(persona);
+            }
+
+            catch (Exception ex)
+            {
+                return StatusCode(500, "No se ha podido eliminar a la persona");
+            }
+        }
+
+
+
     }
 }
+
