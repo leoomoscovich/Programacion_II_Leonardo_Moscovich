@@ -66,6 +66,7 @@
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
     <Compile Include="services\FacturaService.cs" />
+    <Compile Include="services\iFacturaService.cs" />
     <Compile Include="services\IPersonaService.cs" />
     <Compile Include="services\PersonaService.cs" />
     <Compile Include="services\UnitOfWork.cs" />

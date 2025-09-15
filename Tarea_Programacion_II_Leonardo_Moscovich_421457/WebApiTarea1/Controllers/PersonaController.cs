@@ -2,6 +2,8 @@
 using Tarea_Programacion_II_Leonardo_Moscovich_421457.Domain;
 using Tarea_Programacion_II_Leonardo_Moscovich_421457.Services;
 using static System.Runtime.InteropServices.JavaScript.JSType;
+using Negocio.Core.services;  
+
 
 namespace WebApiTarea1.Controllers
 {
@@ -9,7 +11,7 @@ namespace WebApiTarea1.Controllers
     {
         private PersonaService _servicio;
 
-        public PersonaController()
+        public PersonaController(IPersonaService service)
         {
             _servicio = new PersonaService();
         }

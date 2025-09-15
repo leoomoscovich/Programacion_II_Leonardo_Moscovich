@@ -1,15 +1,12 @@
 ﻿using System;
-using System.Collections.Generic;
 using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using Microsoft.Azure.Amqp.Framing;
+using Negocio.Core.services;
 using Tarea_Programacion_II_Leonardo_Moscovich_421457.Data;
 using Tarea_Programacion_II_Leonardo_Moscovich_421457.Domain;
 
-namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Services
+namespace Negocio.Core.services
 {
-    public class FacturaService
+    public class FacturaService : iFacturaService
     {
         private readonly iFacturaRepository _facRep;
         private readonly iArticuloRepository _artRep;

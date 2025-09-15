@@ -7,7 +7,7 @@ using Negocio.Core.services;
 using Tarea_Programacion_II_Leonardo_Moscovich_421457.Data;
 using Tarea_Programacion_II_Leonardo_Moscovich_421457.Domain;
 
-namespace Tarea_Programacion_II_Leonardo_Moscovich_421457.Services
+namespace Negocio.Core.services
 {
     public class PersonaService : IPersonaService
     {

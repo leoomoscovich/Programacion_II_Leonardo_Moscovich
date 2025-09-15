@@ -1,6 +1,7 @@
 using Negocio.Core.services;
 using Tarea_Programacion_II_Leonardo_Moscovich_421457.Data;
-using Tarea_Programacion_II_Leonardo_Moscovich_421457.Services;
+
+
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -26,4 +27,9 @@ app.UseAuthorization();
 app.MapControllers();
 
 app.Run();
+
+builder.Services.AddScoped<iPersonaRepository, PersonaRepository>();
+builder.Services.AddScoped<iFacturaRepository, FacturaRepository>();
+builder.Services.AddScoped<IPersonaService, PersonaService>();
+builder.Services.AddScoped<iFacturaService, FacturaService>();
 
