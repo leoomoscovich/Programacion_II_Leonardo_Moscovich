@@ -9,9 +9,10 @@ namespace Negocio.Core.services
 {
     public interface iFacturaService
     {
-        
-        
+
+        void AgregarItem(Factura factura, int id_articulo, int cantidad);
         bool Guardar(Factura factura);
-        
+
+        Factura GetById(int nro);
     }
 }

@@ -7,13 +7,15 @@ using Negocio.Core.services;
 
 namespace WebApiTarea1.Controllers
 {
-    public class PersonaController : Controller
+    [ApiController]
+    [Route("api/[controller]")]
+    public class PersonaController : ControllerBase
     {
-        private PersonaService _servicio;
+        private readonly IPersonaService _servicio;
 
         public PersonaController(IPersonaService service)
         {
-            _servicio = new PersonaService();
+            _servicio = service;
         }
         [HttpGet]
         public IActionResult GET()

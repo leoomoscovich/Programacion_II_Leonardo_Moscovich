@@ -1,8 +1,10 @@
 ﻿using System;
+using System.Data.SqlClient;
 using System.Linq;
 using Negocio.Core.services;
 using Tarea_Programacion_II_Leonardo_Moscovich_421457.Data;
 using Tarea_Programacion_II_Leonardo_Moscovich_421457.Domain;
+using Tarea_Programacion_II_Leonardo_Moscovich_421457.Services;
 
 namespace Negocio.Core.services
 {
@@ -11,9 +13,6 @@ namespace Negocio.Core.services
         private readonly iFacturaRepository _facRep;
         private readonly iArticuloRepository _artRep;
 
-        public FacturaService()
-        {
-        }
 
         public FacturaService(iFacturaRepository fac, iArticuloRepository art)
         {
@@ -64,6 +63,16 @@ namespace Negocio.Core.services
                 }
             }
         }
+        public Factura GetById(int nro)
+        {
+            using (var cn = new SqlConnection("Data Source=DESKTOP-CFTFTLN;Initial Catalog=PrimeraTarea;Integrated Security=True;"))
+            {
+                cn.Open();
+                // tu repo acepta tx = null, perfecto
+                return _facRep.GetById(nro, cn, null);
+            }
+        }
+
     }
 }
         

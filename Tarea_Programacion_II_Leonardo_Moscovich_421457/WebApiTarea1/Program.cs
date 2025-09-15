@@ -1,20 +1,28 @@
-using Negocio.Core.services;
-using Tarea_Programacion_II_Leonardo_Moscovich_421457.Data;
-
-
+using Negocio.Core.services; // iFacturaService, IPersonaService, FacturaService, PersonaService (en Negocio.Core)
+using Tarea_Programacion_II_Leonardo_Moscovich_421457.Data; // iPersonaRepository, iFacturaRepository, iArticuloRepository, repos concretos
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
-
+// Controllers y Swagger
 builder.Services.AddControllers();
-// Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
+
+
+// Repositorios (del proyecto anterior)
+builder.Services.AddScoped<iPersonaRepository, PersonaRepository>();
+builder.Services.AddScoped<iFacturaRepository, FacturaRepository>();
+builder.Services.AddScoped<iArticuloRepository, ArticuloRepository>();
+
+// Servicios (de Negocio.Core)
+builder.Services.AddScoped<IPersonaService, PersonaService>();
+builder.Services.AddScoped<iFacturaService, FacturaService>();
+
+
 var app = builder.Build();
 
-// Configure the HTTP request pipeline.
+
 if (app.Environment.IsDevelopment())
 {
     app.UseSwagger();
@@ -22,14 +30,10 @@ if (app.Environment.IsDevelopment())
 }
 
 app.UseHttpsRedirection();
-app.UseAuthorization();
+
+app.UseAuthorization(); 
 
 app.MapControllers();
 
 app.Run();
-
-builder.Services.AddScoped<iPersonaRepository, PersonaRepository>();
-builder.Services.AddScoped<iFacturaRepository, FacturaRepository>();
-builder.Services.AddScoped<IPersonaService, PersonaService>();
-builder.Services.AddScoped<iFacturaService, FacturaService>();
 
